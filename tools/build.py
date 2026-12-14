@@ -271,7 +271,7 @@ page = f'''<!DOCTYPE html>
 <section class="thanks" id="acknowledgments">
   <div class="wrap">
     <h2>Acknowledgments</h2>
-    <p>We thank our teaching fellows for their support: Saba Zerefa, Ping Sun and Matthias Jammot, and Kodi Kim, Kieran McDaniel and Angelia Wong. We also thank Champa Gururaj and everyone in the ALL Lab at Harvard SEAS for their lab support.</p>
+    <p>We thank our teaching fellows for their support: Saba Zerefa, Ping Sun, Matthias Jammot, Kodi Kim, Kieran McDaniel, and Angelia Wong. We also thank Champa Gururaj and everyone in the ALL Lab at Harvard SEAS for their lab support.</p>
   </div>
 </section>
 
