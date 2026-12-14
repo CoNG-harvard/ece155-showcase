@@ -236,8 +236,8 @@
   section.hire .wrap { padding-top: 56px; padding-bottom: 56px; display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 32px; align-items: center; }
   section.hire h2 { font-family: var(--serif); font-size: clamp(28px, 3vw, 38px); font-weight: 600; line-height: 1.1; margin: 0 0 12px; }
   section.hire p { margin: 0; font-size: 17px; }
-  .contact { display: flex; flex-direction: column; gap: 10px; align-items: flex-start; }
-  .contact a { display: inline-block; text-decoration: none; padding: 11px 16px; border-radius: 6px; font-weight: 600; font-size: 16px; }
+  .contact { display: grid; grid-template-columns: max-content; gap: 10px; justify-content: start; }
+  .contact a { display: block; text-align: center; text-decoration: none; padding: 11px 18px; border-radius: 6px; font-weight: 600; font-size: 16px; }
   .contact a.p { background: #fff; color: var(--crimson-d); }
   .contact a.s { border: 1.5px solid rgba(255,255,255,.8); color: #fff; }
   footer { padding: 36px 0 52px; color: var(--muted); font-size: 14px; }
@@ -247,8 +247,8 @@
 <section class="hire" id="opportunities">
   <div class="wrap">
     <div>
-      <h2>For employers and research groups</h2>
-      <p>If you have any internship, research assistant or job opportunities and find a good fit among these projects, you’re welcome to reach out to Prof. Na Li.</p>
+      <h2>Connect with our students</h2>
+      <p>Looking for interns, research assistants or new hires with hands-on experience in sensing, embedded systems and feedback control? If a project here catches your eye, feel free to reach out to the students directly, or contact Prof. Na Li, who would be happy to introduce you.</p>
     </div>
     <div class="contact">
       <a class="p" href="mailto:nali@seas.harvard.edu?subject=ECE%20155%20project%20showcase">nali@seas.harvard.edu</a>
