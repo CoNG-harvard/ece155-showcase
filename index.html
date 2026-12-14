@@ -233,29 +233,24 @@
 
 <style>
   section.hire { background: var(--crimson-d); color: #fff; margin-top: 24px; }
-  section.hire .wrap { padding-top: 56px; padding-bottom: 56px; display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 32px; align-items: center; }
+  section.hire .wrap { padding-top: 52px; padding-bottom: 52px; }
   section.hire h2 { font-family: var(--serif); font-size: clamp(28px, 3vw, 38px); font-weight: 600; line-height: 1.1; margin: 0 0 12px; }
-  section.hire p { margin: 0; font-size: 17px; }
-  .contact { display: grid; grid-template-columns: max-content; gap: 10px; justify-content: start; }
-  .contact a { display: block; text-align: center; text-decoration: none; padding: 11px 18px; border-radius: 6px; font-weight: 600; font-size: 16px; }
-  .contact a.p { background: #fff; color: var(--crimson-d); }
-  .contact a.s { border: 1.5px solid rgba(255,255,255,.8); color: #fff; }
+  section.hire p { margin: 0; font-size: 17px; max-width: 52em; }
+  section.hire p.mail { margin-top: 14px; }
+  .mail a { display: inline-flex; align-items: center; gap: 8px; color: #fff; font-weight: 600; text-underline-offset: 3px; }
+  .mail a:hover { text-decoration-thickness: 2px; }
   section.thanks .wrap { padding-top: 44px; padding-bottom: 8px; }
   section.thanks h2 { font-family: var(--serif); font-size: 26px; font-weight: 600; margin: 0 0 10px; color: var(--crimson); }
   section.thanks p { margin: 0; font-size: 16.5px; max-width: 60em; }
   footer { padding: 28px 0 52px; color: var(--muted); font-size: 14px; }
   footer p { margin: 0 0 6px; }
-  @media (max-width: 860px) { section.hire .wrap { grid-template-columns: 1fr; } }
 </style>
 <section class="hire" id="opportunities">
   <div class="wrap">
     <div>
       <h2>Connect with our students</h2>
       <p>Looking for interns, research assistants or new hires with hands-on experience in sensing, embedded systems and feedback control? If a project here catches your eye, feel free to reach out to the students directly, or contact Prof. Na Li, who would be happy to introduce you.</p>
-    </div>
-    <div class="contact">
-      <a class="p" href="mailto:nali@seas.harvard.edu?subject=ECE%20155%20project%20showcase">nali@seas.harvard.edu</a>
-      <a class="s" href="mailto:nalicds@hotmail.com?subject=ECE%20155%20project%20showcase">nalicds@hotmail.com</a>
+      <p class="mail"><a href="mailto:nali@seas.harvard.edu?subject=ECE%20155%20project%20showcase"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5 12 13l8.5-6.5"/></svg>nali@seas.harvard.edu</a></p>
     </div>
   </div>
 </section>
